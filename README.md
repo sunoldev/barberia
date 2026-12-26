@@ -1,5 +1,7 @@
 # Barber Check-In
 
+[![CI](https://github.com/sunoldev/barberia/actions/workflows/ci.yml/badge.svg)](https://github.com/sunoldev/barberia/actions/workflows/ci.yml)
+
 Sistema de recepción y registro de clientes para barberías. Este MVP permite registrar visitas, identificar clientes y mantener un flujo de check-in conectado a una API.
 
 ## Funcionalidades
