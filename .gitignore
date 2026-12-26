@@ -1,8 +1,15 @@
+# Backend environment variables and secrets
 Back-end/.env
+Back-end/.env.*
+!Back-end/.env.example
 Back-end/.venv/
 Back-end/**/__pycache__/
+
+# Frontend dependencies and build output
 Front-end/node_modules/
 Front-end/dist/
 Front-end/.angular/
 Front-end/.vscode/
+
+# Python
 *.pyc
